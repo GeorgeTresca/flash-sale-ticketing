@@ -1,0 +1,5 @@
+fastapi>=0.115,<1
+uvicorn[standard]>=0.34,<1
+python-socketio[asyncio_server]>=5.12,<6
+aiokafka>=0.12,<1
+redis>=5,<7
